@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quote League 2026</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Quotes of 2026</h1>
+        <p>The votings for Sentence of the Year.</p>
+
+        <button class="reset-button" onclick="resetTournament()">
+            Reset Button
+        </button>
+    </header>
+
+    <main>
+
+        <section class="welcome">
+            <h2>THE Dashboard</h2>
+            <p>Welcome to the 2026 quote archive dear hostess.</p>
+        </section>
+
+        <section class="stats-grid">
+
+            <div class="stat-card">
+                <h3>32</h3>
+                <p>Nominations</p>
+            </div>
+
+            <div class="stat-card">
+                <h3 id="completed-matches">0</h3>
+                <p>Matches completed</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>6</h3>
+                <p>Stages</p>
+            </div>
+
+            <div class="stat-card">
+                <h3 id="remaining-matches">32</h3>
+                <p>Matches Remaining</p>
+            </div>
+
+        </section>
+
+        <!-- STAGE 1 -->
+
+        <section class="bracket-section">
+
+            <div class="section-heading">
+                <h2>The Start</h2>
+                <p>Stage 1 - Round of 32</p>
+            </div>
+
+            <div class="match-list" id="match-list"></div>
+
+        </section>
+
+        <!-- STAGE 2 -->
+
+        <section class="bracket-section">
+
+            <div class="section-heading">
+                <h2>Half Way</h2>
+                <p>Stage 2 - Round of 16</p>
+            </div>
+
+            <div class="match-list" id="round-two-list"></div>
+
+        </section>
+
+        <!-- STAGE 3 -->
+
+        <section class="bracket-section">
+
+            <div class="section-heading">
+                <h2>Quarter Finals</h2>
+                <p>Stage 3</p>
+            </div>
+
+            <div class="match-list" id="round-three-list"></div>
+
+        </section>
+
+        <!-- STAGE 4 -->
+
+        <section class="bracket-section">
+
+            <div class="section-heading">
+                <h2>Semi Finals</h2>
+                <p>Stage 4</p>
+            </div>
+
+            <div class="match-list" id="round-four-list"></div>
+
+        </section>
+
+        <!-- STAGE 5 -->
+
+        <section class="bracket-section">
+
+            <div class="section-heading">
+                <h2>Finale</h2>
+                <p>Stage 5</p>
+            </div>
+
+            <div class="match-list" id="round-five-list"></div>
+
+        </section>
+
+        <!-- STAGE 6 -->
+
+        <section class="bracket-section">
+
+            <div class="section-heading">
+                <h2>3rd Place Match</h2>
+                <p>Stage 6 </p>
+            </div>
+
+            <div class="match-list" id="round-six-list"></div>
+
+        </section>
+
+        <!-- FINAL PODIUM -->
+
+        <section id="podium-section" style="display: none;">
+
+            <h2>The Top 3 Resualts Yippeee!!</h2>
+
+            <div class="podium-card">
+                <h3>1st Place - Sentance Of The Year</h3>
+                <p id="first-quote"></p>
+            </div>
+
+            <div class="podium-card">
+                <h3>2nd Place </h3>
+                <p id="second-quote"></p>
+            </div>
+
+            <div class="podium-card">
+                <h3>3rd Place</h3>
+                <p id="third-quote"></p>
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
